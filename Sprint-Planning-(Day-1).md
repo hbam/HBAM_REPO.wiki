@@ -18,6 +18,7 @@
 ### 4. As a video game enthusiast, I want a menu screen so that the game feels complete.
 
 # Sprint Backlog
-
+All user stories need to be completed. Currently working on User Story #1 and #2.
 
 # Burndown Chart
+
