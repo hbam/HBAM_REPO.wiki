@@ -21,4 +21,4 @@
 All user stories need to be completed. Currently working on User Story #1 and #2.
 
 # Burndown Chart
-
+<a href="https://ibb.co/YhwRgtq"><img src="https://i.ibb.co/4p3mkj5/Screen-Shot-2019-02-04-at-8-42-36-AM.png" alt="Screen-Shot-2019-02-04-at-8-42-36-AM" border="0"></a>
