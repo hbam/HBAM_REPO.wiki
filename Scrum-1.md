@@ -1,5 +1,5 @@
 # Scrum Meeting
-![scrum meeting](https://ibb.co/v1KX00K )
+<a href="https://ibb.co/v1KX00K"><img src="https://i.ibb.co/qBPJTTP/DSCF9247.jpg" alt="DSCF9247" border="0" /></a>
 ![scrum meeting second photo](https://ibb.co/Tkq50vv)
 
 ## Objectives & Who Does What
