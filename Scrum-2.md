@@ -13,7 +13,7 @@
 ### Ben:
 1.Working on the homepage.w/ayden
 2.Designing
-3.Testing of game and wwebsite bugs
+3.Testing of game and website bugs
 4.CSS. of homepage webiste whihc links top game now</break>
 
 ### Max:
