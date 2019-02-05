@@ -1,5 +1,6 @@
 ## Objectives & Who Does What
 
+![](         HBAM_REPO/Photo on 2019-02-04 at 9.32 AM.jpg       )
 ### Ayden:
 1. Think of more game ideas.
 2. Add CSS.
