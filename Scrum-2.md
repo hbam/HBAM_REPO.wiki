@@ -1,4 +1,4 @@
-![](HBAM_REPO/Photo on 2019-02-04 at 9.32 AM.jpg)
+![](2019-02-04 at 9.32 AM.jpg)
 ## Objectives & Who Does What
 
 ### Ayden:
