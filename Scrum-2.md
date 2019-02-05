@@ -1,5 +1,5 @@
 ## Objectives & Who Does What
-![](HBAM_REPO/Photo on 2019-02-04 at 9.32 AM.jpg)
+<a href="https://ibb.co/v1KX00K"><img src="https://i.ibb.co/qBPJTTP/DSCF9247.jpg" alt="scrum one photo 1" border="0" /></a>
 
 ### Ayden:
 1. Think of more game ideas.
