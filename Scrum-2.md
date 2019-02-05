@@ -16,9 +16,6 @@ Ayden:
 3.Testing of game and wwebsite bugs
 4.CSS. of homepage webiste whihc links top game now</break>
 
-
-
-
 Max:
-1.still trying to get 2 player but wwithout head henry harder
+1.still trying to get 2 player but without head programmer henry it was harder
 2.Got light and dark mode working for snake game'</break>
