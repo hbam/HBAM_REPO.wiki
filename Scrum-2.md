@@ -2,18 +2,23 @@
 
 Ayden:
 <break>Think of more game ideas.
-Addded more css and different backround to wwebsite
-Make Homepage with directory linking to game and other sections
-added how to play link </break>
+1.Addded more css and different backround to wwebsite
+2.Make Homepage with directory linking to game and other sections
+3.added how to play link </break>
 
 <break> Henry:
-SICK!!!!!!!</break>
+1.SICK!!!!!!!</break>
+
+
 <break>Ben:
-Working on the homepage.w/ayden
-Designing
-Testing of game and wwebsite bugs
-CSS. of homepage webiste whihc links top game now</break>
-<break>
+1.Working on the homepage.w/ayden
+2.Designing
+3.Testing of game and wwebsite bugs
+4.CSS. of homepage webiste whihc links top game now</break>
+
+
+
+
 Max:
-still trying to get 2 player but wwithout head henry harder
-Got light and dark mode working for snake game'</break>
+1.still trying to get 2 player but wwithout head henry harder
+2.Got light and dark mode working for snake game'</break>
