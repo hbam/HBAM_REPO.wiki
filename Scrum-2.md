@@ -8,11 +8,12 @@ added how to play link </break>
 
 <break> Henry:
 SICK!!!!!!!</break>
-Ben:
+<break>Ben:
 Working on the homepage.w/ayden
 Designing
 Testing of game and wwebsite bugs
-CSS. of homepage webiste whihc links top game now
+CSS. of homepage webiste whihc links top game now</break>
+<break>
 Max:
 still trying to get 2 player but wwithout head henry harder
-Got light and dark mode working for snake game'
+Got light and dark mode working for snake game'</break>
