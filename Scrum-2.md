@@ -1,13 +1,13 @@
 
 
 Ayden:
-Think of more game ideas.
+<break>Think of more game ideas.
 Addded more css and different backround to wwebsite
 Make Homepage with directory linking to game and other sections
-added how to play link 
+added how to play link </break>
 
-Henry:
-SICK!!!!!!!
+<break> Henry:
+SICK!!!!!!!</break>
 Ben:
 Working on the homepage.w/ayden
 Designing
