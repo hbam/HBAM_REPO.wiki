@@ -1,5 +1,9 @@
 ![](2019-02-04 at 9.32 AM.jpg)
+# Review of Progress
+
+So far we have completed two of our user stories and are looking to add the menu screen along with possible two-player functionality.
 ## Objectives & Who Does What
+Our objectives are to make the website and also improve the game. 
 
 ### Ayden:
 1. Think of more game ideas.
