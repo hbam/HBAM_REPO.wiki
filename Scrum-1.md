@@ -22,3 +22,5 @@
 2. New revolutionary game mechanic - snake disappears every so often.
 3. Add time limit - if not enough food was collected within the time frame, player loses.
 
+Burndown Chart
+<a href="https://ibb.co/30Ss5bb"><img src="https://i.ibb.co/cN2vK99/Screen-Shot-2019-02-06-at-1-26-42-PM.png" alt="Screen-Shot-2019-02-06-at-1-26-42-PM" border="0"></a>
