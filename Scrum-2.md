@@ -1,4 +1,5 @@
-![](2019-02-04 at 9.32 AM.jpg)
+# Standup Meeting Photo
+<a href="https://ibb.co/b1K9cRV"><img src="https://i.ibb.co/D4R20gF/HBAMstandupmeeting-Scrum2.jpg" alt="HBAMstandupmeeting-Scrum2" border="0"></a>
 # Review of Progress
 
 So far we have completed two of our user stories and are looking to add the menu screen along with possible two-player functionality.
