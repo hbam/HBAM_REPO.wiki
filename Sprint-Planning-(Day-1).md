@@ -13,9 +13,11 @@
 
 ### 2. As a video game enthusiast, I need to see a score counter so that I know how well I am doing.
 
-### 3. As a gamer, I want powerups so that the game is more engaging.
+### 3. As a gamer, I want different powerups so that the game is more engaging.
 
 ### 4. As a video game enthusiast, I want a menu screen so that the game feels complete.
+
+### 5. As an avid gamer, I want better visuals so that the game looks better.
 
 # Sprint Backlog
 All user stories need to be completed. Currently working on User Story #1 and #2.
