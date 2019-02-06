@@ -9,7 +9,7 @@
 
 ### Henry:
 1.SICK!!!!!!!</break>
-
+2. Added game music at home
 
 ### Ben:
 1. Working on the homepage.w/ayden
