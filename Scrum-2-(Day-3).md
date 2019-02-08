@@ -2,11 +2,13 @@
 
 
 # Standup Meeting Photo
-<a href="https://ibb.co/b1K9cRV"><img src="https://i.ibb.co/D4R20gF/HBAMstandupmeeting-Scrum2.jpg" alt="HBAMstandupmeeting-Scrum2" border="0"></a>
+<a href="https://ibb.co/b1K9cRV"><img src="https://i.ibb.co/D4R20gF/HBAMstandupmeeting-Scrum2.jpg" alt="HBAMstandupmeeting-Scrum2" border="0"></a><br>
 (Henry sick)
 # Review of Progress
 
-We managed to complete three of our user stories and are looking to add the menu screen along with possible two-player functionality. Additionally, we updated the GitHub organization Wiki page with the most recent information and added more functionality to the website. To conclude, this was a productive scrum and the team pushed forward even though programmer Henry was sick. The team looks forward to the next scrum to finish the final touches.
+We managed to complete three of our user stories and are looking to add the menu screen along with possible two-player functionality. 
+Additionally, we updated the GitHub organization Wiki page with the most recent information and created and added more functionality to the website. 
+To conclude, this was a productive scrum and the team pushed forward even though programmer Henry was sick. The team looks forward to the next scrum to finish the final touches.
 
 ## Objectives & Who Does What
 Our objectives are to make the website and also improve the game. 
@@ -28,7 +30,7 @@ Our objectives are to make the website and also improve the game.
 4. CSS. of homepage webiste whihc links top game now</break>
 
 ### Max:
-1. still trying to get 2 player but without head programmer henry it was harder
+1. Still trying to get 2 player but without head programmer henry it was harder
 2. Got light and dark mode working for snake game'</break>
 
 # Burndown Chart
