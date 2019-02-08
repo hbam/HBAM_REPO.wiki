@@ -1,3 +1,4 @@
+# Our First Official Scrum as the HBAM team.
 # Scrum Meeting
 <a href="https://ibb.co/v1KX00K"><img src="https://i.ibb.co/qBPJTTP/DSCF9247.jpg" alt="scrum one photo 1" border="0" /></a>
 <a href="https://ibb.co/Tkq50vv"><img src="https://i.ibb.co/vHv8dww/DSCF9252.jpg" alt="scrum one photo 2" border="0" /></a>
