@@ -8,3 +8,5 @@ In the future, we look forward to being more efficient during class by reviewing
 
 ## Jettison
 
+Sickness / Missed classes. We think that we could’ve gotten more work done had we had all of our group members at each meeting.
+
