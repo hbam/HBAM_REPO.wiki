@@ -8,5 +8,5 @@
 
 ## Ayden:
 
-# Max:  I think that we worked really well as a group, and all learned many new things. This was a great experience because it replicated the agile scrum experience almost perfectly.
+## Max:  I think that we worked really well as a group, and all learned many new things. This was a great experience because it replicated the agile scrum experience almost perfectly.
 
