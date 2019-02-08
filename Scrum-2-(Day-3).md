@@ -1,5 +1,6 @@
 # Standup Meeting Photo
 <a href="https://ibb.co/b1K9cRV"><img src="https://i.ibb.co/D4R20gF/HBAMstandupmeeting-Scrum2.jpg" alt="HBAMstandupmeeting-Scrum2" border="0"></a>
+(Henry sick)
 # Review of Progress
 
 So far we have completed two of our user stories and are looking to add the menu screen along with possible two-player functionality.
@@ -26,4 +27,11 @@ Our objectives are to make the website and also improve the game.
 1. still trying to get 2 player but without head programmer henry it was harder
 2. Got light and dark mode working for snake game'</break>
 
+# Burndown Chart
+
+1. **[COMPLETE]**As a gamer, I need a good soundtrack so that I can play this game for hours.
+2. **[COMPLETE**As a video game enthusiast, I need to see a score counter so that I know how well I am doing.
+3. As a gamer, I want different powerups so that the game is more engaging.
+4. As a video game enthusiast, I want a menu screen so that the game feels complete.
+5. **[COMPLETE]**As an avid gamer, I want better visuals so that the game looks better.
 
