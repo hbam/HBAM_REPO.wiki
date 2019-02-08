@@ -6,7 +6,7 @@
 
 ## Ben:
 
-## Ayden:
+## Ayden:I deeply enjoyed working with 3 great men and 3 smart and efficient workers, we not only built off our prior skills of HTML,CSS and JS but we also learned the agile scrum method of working which can be applied over most jobs and real-life applications.
 
 ## Max:  I think that we worked really well as a group, and all learned many new things. This was a great experience because it replicated the agile scrum experience almost perfectly.
 
