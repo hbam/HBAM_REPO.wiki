@@ -20,7 +20,7 @@ Our objectives are to make the website and also improve the game.
 4. Make links to game ON HOMEPAGE.
 
 ### Henry:
-1.SICK!!!!!!!
+1. SICK!!!!!!! <br>
 2. Added game music at home
 
 ### Ben:
