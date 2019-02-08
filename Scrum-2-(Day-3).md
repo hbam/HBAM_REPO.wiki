@@ -9,7 +9,9 @@
 We managed to complete three of our user stories and are looking to add the menu screen along with possible two-player functionality. 
 Additionally, we updated the GitHub organization Wiki page with the most recent information and created and added more functionality to the website. 
 To conclude, this was a productive scrum and the team pushed forward even though programmer Henry was sick. The team looks forward to the next scrum to finish the final touches.
+## Blocking Issues
 
+We noticed that certain aspects of the game were incredibly difficult to tweak and adjust as we needed to make major changes to the code. Additionally, without assistant programmer Henry, head programmer and designer Max was unable to finish as much as he would have liked to.
 ## Objectives & Who Does What
 Our objectives are to make the website and also improve the game. 
 
