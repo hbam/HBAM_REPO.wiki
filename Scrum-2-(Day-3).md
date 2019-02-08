@@ -40,6 +40,6 @@ Our objectives are to make the website and also improve the game.
 1. **[COMPLETE]**As a gamer, I need a good soundtrack so that I can play this game for hours.
 2. As a video game enthusiast, I need to see a score counter so that I know how well I am doing.
 3. As a gamer, I want different powerups so that the game is more engaging.
-4. As a video game enthusiast, I want a menu screen so that the game feels complete.
+4. **[COMPLETE]**As a video game enthusiast, I want a menu screen so that the game feels complete.
 5. **[COMPLETE]**As an avid gamer, I want better visuals so that the game looks better.
 
