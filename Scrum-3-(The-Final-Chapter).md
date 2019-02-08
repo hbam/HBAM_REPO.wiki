@@ -7,22 +7,22 @@
 # Review of Progress
 
 We managed to complete four of our user stories and are putting on the final touches on our work.
-Additionally, we updated the GitHub organization Wiki page with the most recent information and created and added more functionality to the website. 
-To conclude, this was a productive scrum and the team pushed forward even though programmer Henry was sick. The team looks forward to the next scrum to finish the final touches.
+Additionally, we updated the GitHub organization Wiki page with the most recent information and created and added more functionality to the website. Programmers Max and Henry created the menu screen alongside 3 difficulties to choose from, knocking down even more of our user stories. Overall, everything is moving along smoothly as Scrum Master and GitHub Owner Ben and Ayden finish up the wiki and the website.
 ## Blocking Issues
 
-We noticed that certain aspects of the game were incredibly difficult to tweak and adjust as we needed to make major changes to the code. Additionally, without assistant programmer Henry, head programmer and designer Max was unable to finish as much as he would have liked to.
+We noticed that certain aspects of the game were incredibly difficult to tweak and adjust as we needed to make major changes to the code. As a result, we scrapped the powerup user story but replaced it with a difficulty setting to compensate. 
 ## Objectives & Who Does What
 Our objectives are to make the website and also improve the game. 
 
 ## Ayden:
 1. CSS && HTML
- - HowToPLay
+ - How To PLay
   - AboutUs
    - Game
 ### Henry:
 1. Add Score Counter
 2. Assist head programmer Max and refactor code to improve flow.
+3. Ensure there are no bugs in the game
 
 ### Ben:
 ???
