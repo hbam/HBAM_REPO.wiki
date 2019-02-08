@@ -29,4 +29,4 @@ Burndown Chart
 2. As a video game enthusiast, I need to see a score counter so that I know how well I am doing.
 3. As a gamer, I want different powerups so that the game is more engaging.
 4. As a video game enthusiast, I want a menu screen so that the game feels complete.
-5. [COMPLETE]As an avid gamer, I want better visuals so that the game looks better.
+5. **[COMPLETE]**As an avid gamer, I want better visuals so that the game looks better.
