@@ -29,10 +29,10 @@ Our objectives are to make the website and also improve the game.
 1. Working on the homepage.w/ayden
 2. Designing
 3. Testing of game and website bugs
-4. CSS. of homepage webiste whihc links top game now</break>
+4. CSS. of homepage website which links top game now</break>
 
 ### Max:
-1. Still trying to get 2 player but without head programmer henry it was harder
+1. Still trying to get 2-player but without assistant programmer Henry it was harder
 2. Got light and dark mode working for snake game'</break>
 
 # Burndown Chart
