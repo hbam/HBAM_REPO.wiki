@@ -1,9 +1,13 @@
+# SCRUM 2 - Our Second Official Scrum as the HBAM Team.
+
+
 # Standup Meeting Photo
 <a href="https://ibb.co/b1K9cRV"><img src="https://i.ibb.co/D4R20gF/HBAMstandupmeeting-Scrum2.jpg" alt="HBAMstandupmeeting-Scrum2" border="0"></a>
 (Henry sick)
 # Review of Progress
 
-So far we have completed two of our user stories and are looking to add the menu screen along with possible two-player functionality.
+We managed to complete three of our user stories and are looking to add the menu screen along with possible two-player functionality. Additionally, we updated the GitHub organization Wiki page with the most recent information and added more functionality to the website. To conclude, this was a productive scrum and the team pushed forward even though programmer Henry was sick. The team looks forward to the next scrum to finish the final touches.
+
 ## Objectives & Who Does What
 Our objectives are to make the website and also improve the game. 
 
