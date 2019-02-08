@@ -11,7 +11,7 @@
 3. Make Homepage with directory.
 4. Make links to game.
 ### Henry:
-1. Work on the game -> Add sound.
+1. Work on the game -> Add score counter.
 2. Add other components, organize and format code.
 ### Ben:
 1. Working on the homepage.
@@ -27,7 +27,7 @@ Burndown Chart
 <a href="https://ibb.co/30Ss5bb"><img src="https://i.ibb.co/cN2vK99/Screen-Shot-2019-02-06-at-1-26-42-PM.png" alt="Screen-Shot-2019-02-06-at-1-26-42-PM" border="0"></a>
 
 1. As a gamer, I need a good soundtrack so that I can play this game for hours.
-2. As a video game enthusiast, I need to see a score counter so that I know how well I am doing.
+2. **[COMPLETE]**As a video game enthusiast, I need to see a score counter so that I know how well I am doing.
 3. As a gamer, I want different powerups so that the game is more engaging.
 4. As a video game enthusiast, I want a menu screen so that the game feels complete.
 5. **[COMPLETE]**As an avid gamer, I want better visuals so that the game looks better.
